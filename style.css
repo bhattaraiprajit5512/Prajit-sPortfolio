@@ -1,0 +1,186 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+
+body{
+    background:#fcfcfd;
+    color:#333;
+}
+
+
+nav{
+    background:#3f0163;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    font-size:28px;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+.home{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 8%;
+    min-height:100vh;
+}
+
+.text{
+    width:55%;
+}
+
+.text h1{
+    font-size:45px;
+}
+
+.text span{
+    color:#3f0163;
+}
+
+.text h3{
+    color:#ff6600;
+    margin:15px 0;
+}
+
+.text p{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#3f0163;
+    color:white;
+    padding:12px 25px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#3f0163;
+}
+
+.image{
+    width:35%;
+    text-align:center;
+}
+
+.image img{
+    width:280px;
+    border-radius:50%;
+    border:5px solid #f1ecec;
+}
+
+
+section{
+    padding:70px 8%;
+}
+
+section h2{
+    text-align:center;
+    color:#3f0163;
+    margin-bottom:30px;
+}
+
+.skill-box{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill-box div{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+.project{
+    background:white;
+    padding:20px;
+    margin:20px 0;
+    border-left:5px solid #3f0163;
+    box-shadow:0 0 10px rgba(0,0,0,.1);
+}
+
+#contact{
+    text-align:center;
+}
+
+footer{
+    background:#3f0163;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.home{
+    flex-direction:column-reverse;
+    text-align:center;
+}
+
+.text,
+.image{
+    width:100%;
+}
+
+.image img{
+    width:220px;
+    margin-bottom:30px;
+}
+
+.text h1{
+    font-size:35px;
+}
+
+}
